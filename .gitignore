@@ -1,0 +1,44 @@
+# Build and local settings
+/build/
+.gradle/
+local.properties
+*.apk
+*.aab
+*.idsig
+*.dex
+*.class
+*.bundle
+*.zip
+*.7z
+*.tar
+*.log
+# Signing and credentials
+*.[pP]12
+*.[pP][fF][xX]
+*.[jJ][kK][sS]
+*.[kK][eE][yY][sS][tT][oO][rR][eE]
+*.pass
+*.dpapi
+*.key
+*.pem
+*.der
+*.kdbx
+*.gpg
+*.env
+.env*
+*.properties
+*.local
+*password*
+*credential*
+*secret*
+signing/
+keys/
+private/
+*.bak
+# IDE and OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+__pycache__/

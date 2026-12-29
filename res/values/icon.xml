@@ -1,0 +1,2 @@
+<resources><item type="mipmap" name="ic_launcher">@mipmap/launcher_art</item><item type="mipmap" name="ic_launcher_round">@mipmap/ic_launcher</item><color name="launcher_bg">#F0F5FB</color></resources>
+
